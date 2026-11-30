@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T05:32:22.669Z",
+ "generated_at": "2026-11-30T22:35:23.291Z",
  "league": {
   "id": 237688,
   "name": "Pizdez 2026/27"
@@ -86,9 +86,9 @@
   {
    "id": 12,
    "deadline_time": "2026-11-27T18:30:00Z",
-   "finished": false,
+   "finished": true,
    "is_current": true,
-   "data_checked": false
+   "data_checked": true
   },
   {
    "id": 13,
@@ -2047,6 +2047,166 @@
      "multiplier": 0
     }
    ]
+  },
+  {
+   "gw": 12,
+   "entry": 109603,
+   "name": "Roma Samoilenko",
+   "team": "FC ROMANO",
+   "net": 63,
+   "active_chip": null,
+   "squad": [
+    {
+     "name": "Trafford",
+     "pos": "GKP",
+     "points": 7,
+     "raw_points": 7,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "De Cuyper",
+     "pos": "DEF",
+     "points": 2,
+     "raw_points": 2,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Muharemović",
+     "pos": "DEF",
+     "points": 8,
+     "raw_points": 8,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Vuskovic",
+     "pos": "DEF",
+     "points": 1,
+     "raw_points": 1,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "B.Fernandes",
+     "pos": "MID",
+     "points": 4,
+     "raw_points": 4,
+     "captain": false,
+     "vice": true,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Rogers",
+     "pos": "MID",
+     "points": 2,
+     "raw_points": 2,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Gibbs-White",
+     "pos": "MID",
+     "points": 13,
+     "raw_points": 13,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Groß",
+     "pos": "MID",
+     "points": 2,
+     "raw_points": 2,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Mbeumo",
+     "pos": "MID",
+     "points": 1,
+     "raw_points": 1,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Haaland",
+     "pos": "FWD",
+     "points": 9,
+     "raw_points": 9,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Calvert-Lewin",
+     "pos": "FWD",
+     "points": 14,
+     "raw_points": 7,
+     "captain": true,
+     "vice": false,
+     "bench": false,
+     "multiplier": 2
+    },
+    {
+     "name": "Dubravka",
+     "pos": "GKP",
+     "points": 0,
+     "raw_points": 0,
+     "captain": false,
+     "vice": false,
+     "bench": true,
+     "multiplier": 0
+    },
+    {
+     "name": "Barry",
+     "pos": "FWD",
+     "points": 0,
+     "raw_points": 2,
+     "captain": false,
+     "vice": false,
+     "bench": true,
+     "multiplier": 0
+    },
+    {
+     "name": "Konsa",
+     "pos": "DEF",
+     "points": 0,
+     "raw_points": 1,
+     "captain": false,
+     "vice": false,
+     "bench": true,
+     "multiplier": 0
+    },
+    {
+     "name": "van Ewijk",
+     "pos": "DEF",
+     "points": 0,
+     "raw_points": 1,
+     "captain": false,
+     "vice": false,
+     "bench": true,
+     "multiplier": 0
+    }
+   ]
   }
  ],
  "totw": [
@@ -3742,7 +3902,7 @@
   },
   {
    "gw": 12,
-   "final": false,
+   "final": true,
    "formation": "3-4-3",
    "total": 96,
    "players": [
@@ -3993,12 +4153,12 @@
     },
     {
      "gw": 12,
-     "points": 14,
-     "total_points": 773,
+     "points": 39,
+     "total_points": 798,
      "transfers": 1,
      "hit_cost": 0,
-     "bench": 3,
-     "overall_rank": 35507
+     "bench": 4,
+     "overall_rank": 66072
     }
    ],
    "chips": [
@@ -4144,12 +4304,12 @@
     },
     {
      "gw": 12,
-     "points": 19,
-     "total_points": 727,
+     "points": 56,
+     "total_points": 764,
      "transfers": 1,
      "hit_cost": 0,
-     "bench": 1,
-     "overall_rank": 384730
+     "bench": 3,
+     "overall_rank": 367053
     }
    ],
    "chips": [
@@ -4329,12 +4489,12 @@
     },
     {
      "gw": 12,
-     "points": 49,
-     "total_points": 740,
+     "points": 63,
+     "total_points": 754,
      "transfers": 3,
      "hit_cost": 0,
-     "bench": 1,
-     "overall_rank": 221715
+     "bench": 4,
+     "overall_rank": 526203
     }
    ],
    "chips": [
@@ -4485,12 +4645,12 @@
     },
     {
      "gw": 12,
-     "points": 18,
-     "total_points": 715,
+     "points": 47,
+     "total_points": 744,
      "transfers": 1,
      "hit_cost": 0,
-     "bench": 0,
-     "overall_rank": 579879
+     "bench": 6,
+     "overall_rank": 733292
     }
    ],
    "chips": [
@@ -4656,12 +4816,12 @@
     },
     {
      "gw": 12,
-     "points": 23,
-     "total_points": 696,
+     "points": 58,
+     "total_points": 731,
      "transfers": 2,
      "hit_cost": 0,
-     "bench": 1,
-     "overall_rank": 1030372
+     "bench": 11,
+     "overall_rank": 1080126
     }
    ],
    "chips": [
@@ -4827,12 +4987,12 @@
     },
     {
      "gw": 12,
-     "points": 12,
-     "total_points": 702,
+     "points": 40,
+     "total_points": 730,
      "transfers": 2,
      "hit_cost": 0,
-     "bench": 7,
-     "overall_rank": 864410
+     "bench": 19,
+     "overall_rank": 1098282
     }
    ],
    "chips": [
@@ -4994,12 +5154,12 @@
     },
     {
      "gw": 12,
-     "points": 5,
-     "total_points": 683,
+     "points": 46,
+     "total_points": 724,
      "transfers": 1,
      "hit_cost": 0,
-     "bench": 6,
-     "overall_rank": 1412330
+     "bench": 19,
+     "overall_rank": 1282003
     }
    ],
    "chips": [
@@ -5170,12 +5330,12 @@
     },
     {
      "gw": 12,
-     "points": 20,
-     "total_points": 692,
+     "points": 50,
+     "total_points": 722,
      "transfers": 1,
      "hit_cost": 0,
      "bench": 10,
-     "overall_rank": 1132954
+     "overall_rank": 1346726
     }
    ],
    "chips": [
@@ -5322,12 +5482,12 @@
     },
     {
      "gw": 12,
-     "points": 25,
-     "total_points": 682,
+     "points": 58,
+     "total_points": 715,
      "transfers": 1,
      "hit_cost": 0,
      "bench": 15,
-     "overall_rank": 1438860
+     "overall_rank": 1579462
     }
    ],
    "chips": [
@@ -5504,12 +5664,12 @@
     },
     {
      "gw": 12,
-     "points": 24,
-     "total_points": 686,
+     "points": 47,
+     "total_points": 709,
      "transfers": 2,
      "hit_cost": 0,
-     "bench": 1,
-     "overall_rank": 1322095
+     "bench": 13,
+     "overall_rank": 1816691
     }
    ],
    "chips": [
@@ -5675,12 +5835,12 @@
     },
     {
      "gw": 12,
-     "points": 25,
-     "total_points": 679,
+     "points": 45,
+     "total_points": 699,
      "transfers": 3,
      "hit_cost": 4,
-     "bench": 0,
-     "overall_rank": 1547286
+     "bench": 2,
+     "overall_rank": 2210905
     }
    ],
    "chips": [
@@ -5831,12 +5991,12 @@
     },
     {
      "gw": 12,
-     "points": 39,
-     "total_points": 673,
+     "points": 62,
+     "total_points": 696,
      "transfers": 2,
      "hit_cost": 0,
-     "bench": 0,
-     "overall_rank": 1763486
+     "bench": 12,
+     "overall_rank": 2338852
     }
    ],
    "chips": [
@@ -5997,12 +6157,12 @@
     },
     {
      "gw": 12,
-     "points": 8,
-     "total_points": 657,
+     "points": 36,
+     "total_points": 685,
      "transfers": 1,
      "hit_cost": 0,
-     "bench": 0,
-     "overall_rank": 2413647
+     "bench": 2,
+     "overall_rank": 2832831
     }
    ],
    "chips": [
@@ -6168,12 +6328,12 @@
     },
     {
      "gw": 12,
-     "points": 6,
-     "total_points": 640,
+     "points": 37,
+     "total_points": 671,
      "transfers": 1,
      "hit_cost": 0,
-     "bench": 9,
-     "overall_rank": 3211727
+     "bench": 21,
+     "overall_rank": 3511079
     }
    ],
    "chips": [
@@ -6314,12 +6474,12 @@
     },
     {
      "gw": 12,
-     "points": 2,
-     "total_points": 646,
+     "points": 26,
+     "total_points": 670,
      "transfers": 0,
      "hit_cost": 0,
-     "bench": 0,
-     "overall_rank": 2908048
+     "bench": 12,
+     "overall_rank": 3545691
     }
    ],
    "chips": [
@@ -6471,12 +6631,12 @@
     },
     {
      "gw": 12,
-     "points": 8,
-     "total_points": 594,
+     "points": 42,
+     "total_points": 628,
      "transfers": 3,
      "hit_cost": 0,
-     "bench": 0,
-     "overall_rank": 5568808
+     "bench": 12,
+     "overall_rank": 5653736
     }
    ],
    "chips": [
@@ -6657,12 +6817,12 @@
     },
     {
      "gw": 12,
-     "points": 2,
-     "total_points": 561,
+     "points": 44,
+     "total_points": 603,
      "transfers": 2,
      "hit_cost": 0,
-     "bench": 7,
-     "overall_rank": 7094613
+     "bench": 6,
+     "overall_rank": 6775465
     }
    ],
    "chips": [
