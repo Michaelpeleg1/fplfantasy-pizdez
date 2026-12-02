@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T22:37:15.355Z",
+ "generated_at": "2026-12-02T05:37:52.853Z",
  "league": {
   "id": 237688,
   "name": "Pizdez 2026/27"
@@ -4049,7 +4049,7 @@
    "gw": 13,
    "final": false,
    "formation": "3-4-3",
-   "total": 10,
+   "total": 11,
    "players": [
     {
      "name": "Raya",
@@ -4105,7 +4105,7 @@
      "name": "Rudoni",
      "club": "COV",
      "pos": "MID",
-     "points": 9,
+     "points": 10,
      "owners": [
       "Eliel Hurovich"
      ]
@@ -4503,7 +4503,7 @@
      "transfers": 1,
      "hit_cost": 0,
      "bench": 3,
-     "overall_rank": 367053
+     "overall_rank": 381414
     }
    ],
    "chips": [
@@ -4866,7 +4866,7 @@
      "transfers": 1,
      "hit_cost": 0,
      "bench": 0,
-     "overall_rank": 733292
+     "overall_rank": 753361
     }
    ],
    "chips": [
@@ -5046,7 +5046,7 @@
      "transfers": 1,
      "hit_cost": 0,
      "bench": 8,
-     "overall_rank": 1080126
+     "overall_rank": 1101030
     }
    ],
    "chips": [
@@ -5226,7 +5226,7 @@
      "transfers": 0,
      "hit_cost": 0,
      "bench": 0,
-     "overall_rank": 1098282
+     "overall_rank": 1114136
     }
    ],
    "chips": [
@@ -5402,7 +5402,7 @@
      "transfers": 1,
      "hit_cost": 0,
      "bench": 0,
-     "overall_rank": 1282003
+     "overall_rank": 1304786
     }
    ],
    "chips": [
@@ -5583,11 +5583,11 @@
     {
      "gw": 13,
      "points": 1,
-     "total_points": 722,
+     "total_points": 723,
      "transfers": 1,
      "hit_cost": 0,
      "bench": 8,
-     "overall_rank": 1346726
+     "overall_rank": 1336927
     }
    ],
    "chips": [
@@ -5935,11 +5935,11 @@
     {
      "gw": 13,
      "points": 9,
-     "total_points": 699,
+     "total_points": 708,
      "transfers": 1,
      "hit_cost": 0,
      "bench": 0,
-     "overall_rank": 2210905
+     "overall_rank": 1871078
     }
    ],
    "chips": [
@@ -6100,11 +6100,11 @@
     {
      "gw": 13,
      "points": 0,
-     "total_points": 709,
+     "total_points": 705,
      "transfers": 2,
      "hit_cost": 4,
      "bench": 3,
-     "overall_rank": 1816691
+     "overall_rank": 2001483
     }
    ],
    "chips": [
@@ -6284,7 +6284,7 @@
      "transfers": 0,
      "hit_cost": 0,
      "bench": 3,
-     "overall_rank": 2338852
+     "overall_rank": 2355539
     }
    ],
    "chips": [
@@ -6463,7 +6463,7 @@
      "transfers": 1,
      "hit_cost": 0,
      "bench": 0,
-     "overall_rank": 2832831
+     "overall_rank": 2855821
     }
    ],
    "chips": [
@@ -6643,7 +6643,7 @@
      "transfers": 1,
      "hit_cost": 0,
      "bench": 1,
-     "overall_rank": 3511079
+     "overall_rank": 3533224
     }
    ],
    "chips": [
@@ -6798,7 +6798,7 @@
      "transfers": 0,
      "hit_cost": 0,
      "bench": 0,
-     "overall_rank": 3545691
+     "overall_rank": 3564182
     }
    ],
    "chips": [
@@ -6964,7 +6964,7 @@
      "transfers": 1,
      "hit_cost": 0,
      "bench": 0,
-     "overall_rank": 5653736
+     "overall_rank": 5671234
     }
    ],
    "chips": [
@@ -7159,7 +7159,7 @@
      "transfers": 1,
      "hit_cost": 0,
      "bench": 3,
-     "overall_rank": 6775465
+     "overall_rank": 6790137
     }
    ],
    "chips": [
