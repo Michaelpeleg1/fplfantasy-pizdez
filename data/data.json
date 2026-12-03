@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T05:38:58.280Z",
+ "generated_at": "2026-12-03T22:38:13.215Z",
  "league": {
   "id": 237688,
   "name": "Pizdez 2026/27"
@@ -4312,7 +4312,7 @@
     },
     {
      "gw": 13,
-     "points": 47,
+     "points": 48,
      "total_points": 845,
      "transfers": 2,
      "hit_cost": 0,
@@ -4472,11 +4472,11 @@
     },
     {
      "gw": 13,
-     "points": 52,
+     "points": 53,
      "total_points": 816,
      "transfers": 1,
      "hit_cost": 0,
-     "bench": 4,
+     "bench": 6,
      "overall_rank": 286200
     }
    ],
@@ -4666,7 +4666,7 @@
     },
     {
      "gw": 13,
-     "points": 48,
+     "points": 51,
      "total_points": 802,
      "transfers": 0,
      "hit_cost": 0,
@@ -4835,7 +4835,7 @@
     },
     {
      "gw": 13,
-     "points": 47,
+     "points": 51,
      "total_points": 791,
      "transfers": 1,
      "hit_cost": 0,
@@ -5015,7 +5015,7 @@
     },
     {
      "gw": 13,
-     "points": 50,
+     "points": 53,
      "total_points": 780,
      "transfers": 0,
      "hit_cost": 0,
@@ -5191,7 +5191,7 @@
     },
     {
      "gw": 13,
-     "points": 48,
+     "points": 52,
      "total_points": 779,
      "transfers": 1,
      "hit_cost": 0,
@@ -5375,7 +5375,7 @@
      "total_points": 770,
      "transfers": 1,
      "hit_cost": 0,
-     "bench": 12,
+     "bench": 13,
      "overall_rank": 1219519
     }
    ],
@@ -5556,7 +5556,7 @@
     },
     {
      "gw": 13,
-     "points": 47,
+     "points": 51,
      "total_points": 762,
      "transfers": 1,
      "hit_cost": 0,
@@ -5747,7 +5747,7 @@
     },
     {
      "gw": 13,
-     "points": 40,
+     "points": 43,
      "total_points": 762,
      "transfers": 1,
      "hit_cost": 0,
@@ -5908,11 +5908,11 @@
     },
     {
      "gw": 13,
-     "points": 43,
+     "points": 46,
      "total_points": 748,
      "transfers": 2,
      "hit_cost": 4,
-     "bench": 5,
+     "bench": 7,
      "overall_rank": 1978784
     }
    ],
@@ -6088,7 +6088,7 @@
     },
     {
      "gw": 13,
-     "points": 50,
+     "points": 54,
      "total_points": 746,
      "transfers": 0,
      "hit_cost": 0,
@@ -6267,11 +6267,11 @@
     },
     {
      "gw": 13,
-     "points": 39,
+     "points": 42,
      "total_points": 738,
      "transfers": 1,
      "hit_cost": 0,
-     "bench": 2,
+     "bench": 3,
      "overall_rank": 2364246
     }
    ],
@@ -6612,7 +6612,7 @@
     },
     {
      "gw": 13,
-     "points": 48,
+     "points": 50,
      "total_points": 719,
      "transfers": 1,
      "hit_cost": 0,
@@ -6767,7 +6767,7 @@
     },
     {
      "gw": 13,
-     "points": 25,
+     "points": 27,
      "total_points": 695,
      "transfers": 0,
      "hit_cost": 0,
@@ -6933,7 +6933,7 @@
     },
     {
      "gw": 13,
-     "points": 48,
+     "points": 49,
      "total_points": 676,
      "transfers": 1,
      "hit_cost": 0,
@@ -7128,7 +7128,7 @@
     },
     {
      "gw": 13,
-     "points": 46,
+     "points": 47,
      "total_points": 649,
      "transfers": 1,
      "hit_cost": 0,
