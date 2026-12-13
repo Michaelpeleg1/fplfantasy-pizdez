@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T22:35:20.974Z",
+ "generated_at": "2026-12-13T05:33:02.684Z",
  "league": {
   "id": 237688,
   "name": "Pizdez 2026/27"
@@ -4663,7 +4663,7 @@
    "gw": 15,
    "final": false,
    "formation": "3-5-2",
-   "total": 68,
+   "total": 67,
    "players": [
     {
      "name": "Trafford",
@@ -4738,7 +4738,7 @@
      "name": "Doku",
      "club": "MCI",
      "pos": "MID",
-     "points": 6,
+     "points": 5,
      "owners": [
       "YANIV NISSIM"
      ]
