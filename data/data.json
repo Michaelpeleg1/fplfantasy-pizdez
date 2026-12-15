@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T05:35:49.115Z",
+ "generated_at": "2026-12-15T22:36:59.610Z",
  "league": {
   "id": 237688,
   "name": "Pizdez 2026/27"
@@ -107,9 +107,9 @@
   {
    "id": 15,
    "deadline_time": "2026-12-12T13:30:00Z",
-   "finished": false,
+   "finished": true,
    "is_current": true,
-   "data_checked": false
+   "data_checked": true
   },
   {
    "id": 16,
@@ -2527,6 +2527,166 @@
      "multiplier": 0
     }
    ]
+  },
+  {
+   "gw": 15,
+   "entry": 3258010,
+   "name": "Liran Uzal",
+   "team": "Maccabi Uzal",
+   "net": 83,
+   "active_chip": null,
+   "squad": [
+    {
+     "name": "Raya",
+     "pos": "GKP",
+     "points": 2,
+     "raw_points": 2,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Hall",
+     "pos": "DEF",
+     "points": 9,
+     "raw_points": 9,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Calafiori",
+     "pos": "DEF",
+     "points": 5,
+     "raw_points": 5,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "De Cuyper",
+     "pos": "DEF",
+     "points": 2,
+     "raw_points": 2,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Gibbs-White",
+     "pos": "MID",
+     "points": 2,
+     "raw_points": 2,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Ødegaard",
+     "pos": "MID",
+     "points": 15,
+     "raw_points": 15,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Wirtz",
+     "pos": "MID",
+     "points": 3,
+     "raw_points": 3,
+     "captain": false,
+     "vice": true,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Groß",
+     "pos": "MID",
+     "points": 10,
+     "raw_points": 10,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Barnes",
+     "pos": "MID",
+     "points": 3,
+     "raw_points": 3,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Haaland",
+     "pos": "FWD",
+     "points": 12,
+     "raw_points": 6,
+     "captain": true,
+     "vice": false,
+     "bench": false,
+     "multiplier": 2
+    },
+    {
+     "name": "N.Jackson",
+     "pos": "FWD",
+     "points": 20,
+     "raw_points": 20,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Kinsky",
+     "pos": "GKP",
+     "points": 0,
+     "raw_points": 0,
+     "captain": false,
+     "vice": false,
+     "bench": true,
+     "multiplier": 0
+    },
+    {
+     "name": "Evanilson",
+     "pos": "FWD",
+     "points": 0,
+     "raw_points": 2,
+     "captain": false,
+     "vice": false,
+     "bench": true,
+     "multiplier": 0
+    },
+    {
+     "name": "Davis",
+     "pos": "DEF",
+     "points": 0,
+     "raw_points": 1,
+     "captain": false,
+     "vice": false,
+     "bench": true,
+     "multiplier": 0
+    },
+    {
+     "name": "Mitchell",
+     "pos": "DEF",
+     "points": 0,
+     "raw_points": 0,
+     "captain": false,
+     "vice": false,
+     "bench": true,
+     "multiplier": 0
+    }
+   ]
   }
  ],
  "totw": [
@@ -4661,9 +4821,9 @@
   },
   {
    "gw": 15,
-   "final": false,
+   "final": true,
    "formation": "3-5-2",
-   "total": 125,
+   "total": 126,
    "players": [
     {
      "name": "Trafford",
@@ -4699,12 +4859,14 @@
      ]
     },
     {
-     "name": "Egan",
-     "club": "HUL",
+     "name": "Muharemović",
+     "club": "LEE",
      "pos": "DEF",
-     "points": 7,
+     "points": 8,
      "owners": [
-      "Eliel Hurovich"
+      "Roma Samoilenko",
+      "David Kravinsky",
+      "Evgeny Friedman"
      ]
     },
     {
@@ -4722,8 +4884,8 @@
      "pos": "MID",
      "points": 11,
      "owners": [
-      "Yogev Balilti",
-      "David Kravinsky"
+      "David Kravinsky",
+      "Yogev Balilti"
      ]
     },
     {
@@ -4745,11 +4907,11 @@
       "Roma Samoilenko",
       "Ran Meltser",
       "ron hoffman",
-      "daniel sagiants",
       "Shlomi Anavi",
       "Gena Shulik",
-      "yoan stoyanov",
+      "daniel sagiants",
       "Evgeny Friedman",
+      "yoan stoyanov",
       "Eliel Hurovich",
       "Liran Uzal",
       "Guy Mizrahi"
@@ -4762,8 +4924,10 @@
      "points": 10,
      "owners": [
       "Ran Meltser",
-      "ron hoffman",
       "David Kravinsky",
+      "ron hoffman",
+      "Shlomi Anavi",
+      "Gena Shulik",
       "Evgeny Friedman",
       "Eliel Hurovich",
       "Shai Zamir",
@@ -4781,11 +4945,11 @@
       "Ran Meltser",
       "ron hoffman",
       "Yogev Balilti",
-      "daniel sagiants",
       "Shlomi Anavi",
       "Gena Shulik",
-      "yoan stoyanov",
+      "daniel sagiants",
       "Evgeny Friedman",
+      "yoan stoyanov",
       "Shai Zamir",
       "Liran Uzal"
      ]
@@ -4936,12 +5100,12 @@
     },
     {
      "gw": 15,
-     "points": 70,
-     "total_points": 973,
+     "points": 72,
+     "total_points": 975,
      "transfers": 1,
      "hit_cost": 0,
-     "bench": 7,
-     "overall_rank": 46027
+     "bench": 5,
+     "overall_rank": 51894
     }
    ],
    "chips": [
@@ -5118,12 +5282,12 @@
     },
     {
      "gw": 15,
-     "points": 55,
-     "total_points": 947,
+     "points": 63,
+     "total_points": 955,
      "transfers": 0,
      "hit_cost": 0,
-     "bench": 8,
-     "overall_rank": 163456
+     "bench": 0,
+     "overall_rank": 137012
     }
    ],
    "chips": [
@@ -5310,7 +5474,7 @@
      "transfers": 0,
      "hit_cost": 0,
      "bench": 11,
-     "overall_rank": 163456
+     "overall_rank": 191853
     }
    ],
    "chips": [
@@ -5371,6 +5535,218 @@
      "season": "2025/26",
      "total": 2078,
      "rank": 2637355
+    }
+   ]
+  },
+  {
+   "entry": 466921,
+   "player_name": "David Kravinsky",
+   "team_name": "RUN&GUN",
+   "gws": [
+    {
+     "gw": 1,
+     "points": 70,
+     "total_points": 70,
+     "transfers": 0,
+     "hit_cost": 0,
+     "bench": 0,
+     "overall_rank": 529735
+    },
+    {
+     "gw": 2,
+     "points": 106,
+     "total_points": 176,
+     "transfers": 0,
+     "hit_cost": 0,
+     "bench": 7,
+     "overall_rank": 280868
+    },
+    {
+     "gw": 3,
+     "points": 63,
+     "total_points": 239,
+     "transfers": 2,
+     "hit_cost": 0,
+     "bench": 12,
+     "overall_rank": 105666
+    },
+    {
+     "gw": 4,
+     "points": 63,
+     "total_points": 298,
+     "transfers": 2,
+     "hit_cost": 4,
+     "bench": 13,
+     "overall_rank": 851410
+    },
+    {
+     "gw": 5,
+     "points": 62,
+     "total_points": 360,
+     "transfers": 0,
+     "hit_cost": 0,
+     "bench": 0,
+     "overall_rank": 404629
+    },
+    {
+     "gw": 6,
+     "points": 67,
+     "total_points": 423,
+     "transfers": 2,
+     "hit_cost": 4,
+     "bench": 15,
+     "overall_rank": 599775
+    },
+    {
+     "gw": 7,
+     "points": 72,
+     "total_points": 495,
+     "transfers": 0,
+     "hit_cost": 0,
+     "bench": 11,
+     "overall_rank": 529931
+    },
+    {
+     "gw": 8,
+     "points": 38,
+     "total_points": 533,
+     "transfers": 2,
+     "hit_cost": 0,
+     "bench": 12,
+     "overall_rank": 806583
+    },
+    {
+     "gw": 9,
+     "points": 65,
+     "total_points": 594,
+     "transfers": 2,
+     "hit_cost": 4,
+     "bench": 24,
+     "overall_rank": 686748
+    },
+    {
+     "gw": 10,
+     "points": 78,
+     "total_points": 672,
+     "transfers": 0,
+     "hit_cost": 0,
+     "bench": 5,
+     "overall_rank": 396296
+    },
+    {
+     "gw": 11,
+     "points": 36,
+     "total_points": 708,
+     "transfers": 1,
+     "hit_cost": 0,
+     "bench": 4,
+     "overall_rank": 416943
+    },
+    {
+     "gw": 12,
+     "points": 56,
+     "total_points": 764,
+     "transfers": 1,
+     "hit_cost": 0,
+     "bench": 3,
+     "overall_rank": 367053
+    },
+    {
+     "gw": 13,
+     "points": 53,
+     "total_points": 817,
+     "transfers": 1,
+     "hit_cost": 0,
+     "bench": 6,
+     "overall_rank": 324497
+    },
+    {
+     "gw": 14,
+     "points": 60,
+     "total_points": 877,
+     "transfers": 0,
+     "hit_cost": 0,
+     "bench": 5,
+     "overall_rank": 227846
+    },
+    {
+     "gw": 15,
+     "points": 52,
+     "total_points": 929,
+     "transfers": 2,
+     "hit_cost": 0,
+     "bench": 2,
+     "overall_rank": 382586
+    }
+   ],
+   "chips": [
+    {
+     "name": "bboost",
+     "gw": 1
+    },
+    {
+     "name": "3xc",
+     "gw": 3
+    },
+    {
+     "name": "freehit",
+     "gw": 5
+    },
+    {
+     "name": "wildcard",
+     "gw": 10
+    }
+   ],
+   "past": [
+    {
+     "season": "2014/15",
+     "total": 1544,
+     "rank": 2367081
+    },
+    {
+     "season": "2017/18",
+     "total": 1908,
+     "rank": 1944196
+    },
+    {
+     "season": "2018/19",
+     "total": 1986,
+     "rank": 2048197
+    },
+    {
+     "season": "2019/20",
+     "total": 2157,
+     "rank": 511730
+    },
+    {
+     "season": "2020/21",
+     "total": 2319,
+     "rank": 291726
+    },
+    {
+     "season": "2021/22",
+     "total": 2544,
+     "rank": 55503
+    },
+    {
+     "season": "2022/23",
+     "total": 2529,
+     "rank": 97405
+    },
+    {
+     "season": "2023/24",
+     "total": 2441,
+     "rank": 210828
+    },
+    {
+     "season": "2024/25",
+     "total": 2532,
+     "rank": 65160
+    },
+    {
+     "season": "2025/26",
+     "total": 2361,
+     "rank": 38397
     }
    ]
   },
@@ -5512,7 +5888,7 @@
      "transfers": 1,
      "hit_cost": 0,
      "bench": 13,
-     "overall_rank": 393648
+     "overall_rank": 442879
     }
    ],
    "chips": [
@@ -5701,12 +6077,12 @@
     },
     {
      "gw": 15,
-     "points": 67,
-     "total_points": 923,
+     "points": 68,
+     "total_points": 924,
      "transfers": 1,
      "hit_cost": 0,
-     "bench": 11,
-     "overall_rank": 412980
+     "bench": 10,
+     "overall_rank": 449236
     }
    ],
    "chips": [
@@ -5767,397 +6143,6 @@
      "season": "2025/26",
      "total": 2128,
      "rank": 1833039
-    }
-   ]
-  },
-  {
-   "entry": 466921,
-   "player_name": "David Kravinsky",
-   "team_name": "RUN&GUN",
-   "gws": [
-    {
-     "gw": 1,
-     "points": 70,
-     "total_points": 70,
-     "transfers": 0,
-     "hit_cost": 0,
-     "bench": 0,
-     "overall_rank": 529735
-    },
-    {
-     "gw": 2,
-     "points": 106,
-     "total_points": 176,
-     "transfers": 0,
-     "hit_cost": 0,
-     "bench": 7,
-     "overall_rank": 280868
-    },
-    {
-     "gw": 3,
-     "points": 63,
-     "total_points": 239,
-     "transfers": 2,
-     "hit_cost": 0,
-     "bench": 12,
-     "overall_rank": 105666
-    },
-    {
-     "gw": 4,
-     "points": 63,
-     "total_points": 298,
-     "transfers": 2,
-     "hit_cost": 4,
-     "bench": 13,
-     "overall_rank": 851410
-    },
-    {
-     "gw": 5,
-     "points": 62,
-     "total_points": 360,
-     "transfers": 0,
-     "hit_cost": 0,
-     "bench": 0,
-     "overall_rank": 404629
-    },
-    {
-     "gw": 6,
-     "points": 67,
-     "total_points": 423,
-     "transfers": 2,
-     "hit_cost": 4,
-     "bench": 15,
-     "overall_rank": 599775
-    },
-    {
-     "gw": 7,
-     "points": 72,
-     "total_points": 495,
-     "transfers": 0,
-     "hit_cost": 0,
-     "bench": 11,
-     "overall_rank": 529931
-    },
-    {
-     "gw": 8,
-     "points": 38,
-     "total_points": 533,
-     "transfers": 2,
-     "hit_cost": 0,
-     "bench": 12,
-     "overall_rank": 806583
-    },
-    {
-     "gw": 9,
-     "points": 65,
-     "total_points": 594,
-     "transfers": 2,
-     "hit_cost": 4,
-     "bench": 24,
-     "overall_rank": 686748
-    },
-    {
-     "gw": 10,
-     "points": 78,
-     "total_points": 672,
-     "transfers": 0,
-     "hit_cost": 0,
-     "bench": 5,
-     "overall_rank": 396296
-    },
-    {
-     "gw": 11,
-     "points": 36,
-     "total_points": 708,
-     "transfers": 1,
-     "hit_cost": 0,
-     "bench": 4,
-     "overall_rank": 416943
-    },
-    {
-     "gw": 12,
-     "points": 56,
-     "total_points": 764,
-     "transfers": 1,
-     "hit_cost": 0,
-     "bench": 3,
-     "overall_rank": 367053
-    },
-    {
-     "gw": 13,
-     "points": 53,
-     "total_points": 817,
-     "transfers": 1,
-     "hit_cost": 0,
-     "bench": 6,
-     "overall_rank": 324497
-    },
-    {
-     "gw": 14,
-     "points": 60,
-     "total_points": 877,
-     "transfers": 0,
-     "hit_cost": 0,
-     "bench": 5,
-     "overall_rank": 227846
-    },
-    {
-     "gw": 15,
-     "points": 45,
-     "total_points": 922,
-     "transfers": 2,
-     "hit_cost": 0,
-     "bench": 9,
-     "overall_rank": 428333
-    }
-   ],
-   "chips": [
-    {
-     "name": "bboost",
-     "gw": 1
-    },
-    {
-     "name": "3xc",
-     "gw": 3
-    },
-    {
-     "name": "freehit",
-     "gw": 5
-    },
-    {
-     "name": "wildcard",
-     "gw": 10
-    }
-   ],
-   "past": [
-    {
-     "season": "2014/15",
-     "total": 1544,
-     "rank": 2367081
-    },
-    {
-     "season": "2017/18",
-     "total": 1908,
-     "rank": 1944196
-    },
-    {
-     "season": "2018/19",
-     "total": 1986,
-     "rank": 2048197
-    },
-    {
-     "season": "2019/20",
-     "total": 2157,
-     "rank": 511730
-    },
-    {
-     "season": "2020/21",
-     "total": 2319,
-     "rank": 291726
-    },
-    {
-     "season": "2021/22",
-     "total": 2544,
-     "rank": 55503
-    },
-    {
-     "season": "2022/23",
-     "total": 2529,
-     "rank": 97405
-    },
-    {
-     "season": "2023/24",
-     "total": 2441,
-     "rank": 210828
-    },
-    {
-     "season": "2024/25",
-     "total": 2532,
-     "rank": 65160
-    },
-    {
-     "season": "2025/26",
-     "total": 2361,
-     "rank": 38397
-    }
-   ]
-  },
-  {
-   "entry": 4467392,
-   "player_name": "daniel sagiants",
-   "team_name": "chakito",
-   "gws": [
-    {
-     "gw": 1,
-     "points": 49,
-     "total_points": 49,
-     "transfers": 0,
-     "hit_cost": 0,
-     "bench": 11,
-     "overall_rank": 4673927
-    },
-    {
-     "gw": 2,
-     "points": 115,
-     "total_points": 164,
-     "transfers": 0,
-     "hit_cost": 0,
-     "bench": 9,
-     "overall_rank": 783760
-    },
-    {
-     "gw": 3,
-     "points": 47,
-     "total_points": 211,
-     "transfers": 2,
-     "hit_cost": 0,
-     "bench": 4,
-     "overall_rank": 1258756
-    },
-    {
-     "gw": 4,
-     "points": 74,
-     "total_points": 285,
-     "transfers": 0,
-     "hit_cost": 0,
-     "bench": 9,
-     "overall_rank": 1569102
-    },
-    {
-     "gw": 5,
-     "points": 35,
-     "total_points": 320,
-     "transfers": 1,
-     "hit_cost": 0,
-     "bench": 10,
-     "overall_rank": 2660900
-    },
-    {
-     "gw": 6,
-     "points": 71,
-     "total_points": 391,
-     "transfers": 0,
-     "hit_cost": 0,
-     "bench": 7,
-     "overall_rank": 2118964
-    },
-    {
-     "gw": 7,
-     "points": 74,
-     "total_points": 465,
-     "transfers": 2,
-     "hit_cost": 0,
-     "bench": 3,
-     "overall_rank": 1673154
-    },
-    {
-     "gw": 8,
-     "points": 46,
-     "total_points": 511,
-     "transfers": 0,
-     "hit_cost": 0,
-     "bench": 1,
-     "overall_rank": 1689670
-    },
-    {
-     "gw": 9,
-     "points": 61,
-     "total_points": 572,
-     "transfers": 2,
-     "hit_cost": 0,
-     "bench": 2,
-     "overall_rank": 1377420
-    },
-    {
-     "gw": 10,
-     "points": 64,
-     "total_points": 636,
-     "transfers": 1,
-     "hit_cost": 0,
-     "bench": 1,
-     "overall_rank": 1297573
-    },
-    {
-     "gw": 11,
-     "points": 36,
-     "total_points": 672,
-     "transfers": 1,
-     "hit_cost": 0,
-     "bench": 5,
-     "overall_rank": 1318582
-    },
-    {
-     "gw": 12,
-     "points": 50,
-     "total_points": 722,
-     "transfers": 1,
-     "hit_cost": 0,
-     "bench": 10,
-     "overall_rank": 1346726
-    },
-    {
-     "gw": 13,
-     "points": 51,
-     "total_points": 773,
-     "transfers": 1,
-     "hit_cost": 0,
-     "bench": 2,
-     "overall_rank": 1263412
-    },
-    {
-     "gw": 14,
-     "points": 57,
-     "total_points": 830,
-     "transfers": 1,
-     "hit_cost": 0,
-     "bench": 5,
-     "overall_rank": 1024925
-    },
-    {
-     "gw": 15,
-     "points": 61,
-     "total_points": 887,
-     "transfers": 2,
-     "hit_cost": 4,
-     "bench": 4,
-     "overall_rank": 1131351
-    }
-   ],
-   "chips": [
-    {
-     "name": "wildcard",
-     "gw": 4
-    },
-    {
-     "name": "3xc",
-     "gw": 7
-    }
-   ],
-   "past": [
-    {
-     "season": "2019/20",
-     "total": 2174,
-     "rank": 416010
-    },
-    {
-     "season": "2020/21",
-     "total": 1964,
-     "rank": 2966463
-    },
-    {
-     "season": "2023/24",
-     "total": 2229,
-     "rank": 1817397
-    },
-    {
-     "season": "2024/25",
-     "total": 2409,
-     "rank": 515991
-    },
-    {
-     "season": "2025/26",
-     "total": 2288,
-     "rank": 237193
     }
    ]
   },
@@ -6294,12 +6279,12 @@
     },
     {
      "gw": 15,
-     "points": 67,
-     "total_points": 881,
+     "points": 77,
+     "total_points": 891,
      "transfers": 1,
      "hit_cost": 0,
-     "bench": 9,
-     "overall_rank": 1296753
+     "bench": -1,
+     "overall_rank": 1111182
     }
    ],
    "chips": [
@@ -6496,12 +6481,12 @@
     },
     {
      "gw": 15,
-     "points": 68,
-     "total_points": 877,
+     "points": 78,
+     "total_points": 887,
      "transfers": 0,
      "hit_cost": 0,
-     "bench": 17,
-     "overall_rank": 1403430
+     "bench": 7,
+     "overall_rank": 1207828
     }
    ],
    "chips": [
@@ -6567,199 +6552,181 @@
    ]
   },
   {
-   "entry": 4742791,
-   "player_name": "yoan stoyanov",
-   "team_name": "yoanst27",
+   "entry": 4467392,
+   "player_name": "daniel sagiants",
+   "team_name": "chakito",
    "gws": [
     {
      "gw": 1,
-     "points": 64,
-     "total_points": 64,
+     "points": 49,
+     "total_points": 49,
      "transfers": 0,
      "hit_cost": 0,
-     "bench": 0,
-     "overall_rank": 1142767
+     "bench": 11,
+     "overall_rank": 4673927
     },
     {
      "gw": 2,
-     "points": 82,
-     "total_points": 146,
+     "points": 115,
+     "total_points": 164,
      "transfers": 0,
      "hit_cost": 0,
-     "bench": 20,
-     "overall_rank": 2439660
+     "bench": 9,
+     "overall_rank": 783760
     },
     {
      "gw": 3,
-     "points": 59,
-     "total_points": 205,
-     "transfers": 0,
+     "points": 47,
+     "total_points": 211,
+     "transfers": 2,
      "hit_cost": 0,
-     "bench": 0,
-     "overall_rank": 1756946
+     "bench": 4,
+     "overall_rank": 1258756
     },
     {
      "gw": 4,
-     "points": 69,
-     "total_points": 274,
+     "points": 74,
+     "total_points": 285,
      "transfers": 0,
      "hit_cost": 0,
-     "bench": 4,
-     "overall_rank": 2406494
+     "bench": 9,
+     "overall_rank": 1569102
     },
     {
      "gw": 5,
-     "points": 52,
-     "total_points": 326,
-     "transfers": 3,
+     "points": 35,
+     "total_points": 320,
+     "transfers": 1,
      "hit_cost": 0,
-     "bench": 23,
-     "overall_rank": 2175978
+     "bench": 10,
+     "overall_rank": 2660900
     },
     {
      "gw": 6,
-     "points": 65,
+     "points": 71,
      "total_points": 391,
      "transfers": 0,
      "hit_cost": 0,
-     "bench": 2,
+     "bench": 7,
      "overall_rank": 2118964
     },
     {
      "gw": 7,
-     "points": 66,
-     "total_points": 457,
+     "points": 74,
+     "total_points": 465,
      "transfers": 2,
      "hit_cost": 0,
      "bench": 3,
-     "overall_rank": 2098389
+     "overall_rank": 1673154
     },
     {
      "gw": 8,
-     "points": 42,
-     "total_points": 499,
-     "transfers": 1,
+     "points": 46,
+     "total_points": 511,
+     "transfers": 0,
      "hit_cost": 0,
-     "bench": 9,
-     "overall_rank": 2341345
+     "bench": 1,
+     "overall_rank": 1689670
     },
     {
      "gw": 9,
-     "points": 43,
-     "total_points": 542,
-     "transfers": 1,
+     "points": 61,
+     "total_points": 572,
+     "transfers": 2,
      "hit_cost": 0,
-     "bench": 5,
-     "overall_rank": 2787947
+     "bench": 2,
+     "overall_rank": 1377420
     },
     {
      "gw": 10,
-     "points": 59,
-     "total_points": 601,
+     "points": 64,
+     "total_points": 636,
      "transfers": 1,
      "hit_cost": 0,
-     "bench": 5,
-     "overall_rank": 2775016
+     "bench": 1,
+     "overall_rank": 1297573
     },
     {
      "gw": 11,
-     "points": 33,
-     "total_points": 634,
-     "transfers": 0,
+     "points": 36,
+     "total_points": 672,
+     "transfers": 1,
      "hit_cost": 0,
-     "bench": 8,
-     "overall_rank": 2913904
+     "bench": 5,
+     "overall_rank": 1318582
     },
     {
      "gw": 12,
-     "points": 62,
-     "total_points": 696,
-     "transfers": 2,
+     "points": 50,
+     "total_points": 722,
+     "transfers": 1,
      "hit_cost": 0,
-     "bench": 12,
-     "overall_rank": 2338852
+     "bench": 10,
+     "overall_rank": 1346726
     },
     {
      "gw": 13,
-     "points": 54,
-     "total_points": 750,
-     "transfers": 0,
+     "points": 51,
+     "total_points": 773,
+     "transfers": 1,
      "hit_cost": 0,
-     "bench": 6,
-     "overall_rank": 2060885
+     "bench": 2,
+     "overall_rank": 1263412
     },
     {
      "gw": 14,
-     "points": 70,
-     "total_points": 816,
-     "transfers": 2,
-     "hit_cost": 4,
+     "points": 57,
+     "total_points": 830,
+     "transfers": 1,
+     "hit_cost": 0,
      "bench": 5,
-     "overall_rank": 1428874
+     "overall_rank": 1024925
     },
     {
      "gw": 15,
-     "points": 58,
-     "total_points": 874,
-     "transfers": 0,
-     "hit_cost": 0,
-     "bench": 7,
-     "overall_rank": 1495327
+     "points": 61,
+     "total_points": 887,
+     "transfers": 2,
+     "hit_cost": 4,
+     "bench": 4,
+     "overall_rank": 1218397
     }
    ],
    "chips": [
     {
-     "name": "bboost",
-     "gw": 1
-    },
-    {
-     "name": "freehit",
-     "gw": 3
+     "name": "wildcard",
+     "gw": 4
     },
     {
      "name": "3xc",
      "gw": 7
-    },
-    {
-     "name": "wildcard",
-     "gw": 13
     }
    ],
    "past": [
     {
      "season": "2019/20",
-     "total": 1834,
-     "rank": 3878255
+     "total": 2174,
+     "rank": 416010
     },
     {
      "season": "2020/21",
-     "total": 1927,
-     "rank": 3323987
-    },
-    {
-     "season": "2021/22",
-     "total": 1801,
-     "rank": 4790793
-    },
-    {
-     "season": "2022/23",
-     "total": 1882,
-     "rank": 6648293
+     "total": 1964,
+     "rank": 2966463
     },
     {
      "season": "2023/24",
-     "total": 2023,
-     "rank": 4508469
+     "total": 2229,
+     "rank": 1817397
     },
     {
      "season": "2024/25",
-     "total": 2239,
-     "rank": 2291314
+     "total": 2409,
+     "rank": 515991
     },
     {
      "season": "2025/26",
-     "total": 2183,
-     "rank": 1088283
+     "total": 2288,
+     "rank": 237193
     }
    ]
   },
@@ -6896,12 +6863,12 @@
     },
     {
      "gw": 15,
-     "points": 66,
-     "total_points": 872,
+     "points": 74,
+     "total_points": 880,
      "transfers": 1,
      "hit_cost": 0,
-     "bench": 18,
-     "overall_rank": 1557791
+     "bench": 10,
+     "overall_rank": 1408642
     }
    ],
    "chips": [
@@ -6969,6 +6936,203 @@
      "season": "2025/26",
      "total": 2451,
      "rank": 850
+    }
+   ]
+  },
+  {
+   "entry": 4742791,
+   "player_name": "yoan stoyanov",
+   "team_name": "yoanst27",
+   "gws": [
+    {
+     "gw": 1,
+     "points": 64,
+     "total_points": 64,
+     "transfers": 0,
+     "hit_cost": 0,
+     "bench": 0,
+     "overall_rank": 1142767
+    },
+    {
+     "gw": 2,
+     "points": 82,
+     "total_points": 146,
+     "transfers": 0,
+     "hit_cost": 0,
+     "bench": 20,
+     "overall_rank": 2439660
+    },
+    {
+     "gw": 3,
+     "points": 59,
+     "total_points": 205,
+     "transfers": 0,
+     "hit_cost": 0,
+     "bench": 0,
+     "overall_rank": 1756946
+    },
+    {
+     "gw": 4,
+     "points": 69,
+     "total_points": 274,
+     "transfers": 0,
+     "hit_cost": 0,
+     "bench": 4,
+     "overall_rank": 2406494
+    },
+    {
+     "gw": 5,
+     "points": 52,
+     "total_points": 326,
+     "transfers": 3,
+     "hit_cost": 0,
+     "bench": 23,
+     "overall_rank": 2175978
+    },
+    {
+     "gw": 6,
+     "points": 65,
+     "total_points": 391,
+     "transfers": 0,
+     "hit_cost": 0,
+     "bench": 2,
+     "overall_rank": 2118964
+    },
+    {
+     "gw": 7,
+     "points": 66,
+     "total_points": 457,
+     "transfers": 2,
+     "hit_cost": 0,
+     "bench": 3,
+     "overall_rank": 2098389
+    },
+    {
+     "gw": 8,
+     "points": 42,
+     "total_points": 499,
+     "transfers": 1,
+     "hit_cost": 0,
+     "bench": 9,
+     "overall_rank": 2341345
+    },
+    {
+     "gw": 9,
+     "points": 43,
+     "total_points": 542,
+     "transfers": 1,
+     "hit_cost": 0,
+     "bench": 5,
+     "overall_rank": 2787947
+    },
+    {
+     "gw": 10,
+     "points": 59,
+     "total_points": 601,
+     "transfers": 1,
+     "hit_cost": 0,
+     "bench": 5,
+     "overall_rank": 2775016
+    },
+    {
+     "gw": 11,
+     "points": 33,
+     "total_points": 634,
+     "transfers": 0,
+     "hit_cost": 0,
+     "bench": 8,
+     "overall_rank": 2913904
+    },
+    {
+     "gw": 12,
+     "points": 62,
+     "total_points": 696,
+     "transfers": 2,
+     "hit_cost": 0,
+     "bench": 12,
+     "overall_rank": 2338852
+    },
+    {
+     "gw": 13,
+     "points": 54,
+     "total_points": 750,
+     "transfers": 0,
+     "hit_cost": 0,
+     "bench": 6,
+     "overall_rank": 2060885
+    },
+    {
+     "gw": 14,
+     "points": 70,
+     "total_points": 816,
+     "transfers": 2,
+     "hit_cost": 4,
+     "bench": 5,
+     "overall_rank": 1428874
+    },
+    {
+     "gw": 15,
+     "points": 57,
+     "total_points": 873,
+     "transfers": 0,
+     "hit_cost": 0,
+     "bench": 8,
+     "overall_rank": 1626279
+    }
+   ],
+   "chips": [
+    {
+     "name": "bboost",
+     "gw": 1
+    },
+    {
+     "name": "freehit",
+     "gw": 3
+    },
+    {
+     "name": "3xc",
+     "gw": 7
+    },
+    {
+     "name": "wildcard",
+     "gw": 13
+    }
+   ],
+   "past": [
+    {
+     "season": "2019/20",
+     "total": 1834,
+     "rank": 3878255
+    },
+    {
+     "season": "2020/21",
+     "total": 1927,
+     "rank": 3323987
+    },
+    {
+     "season": "2021/22",
+     "total": 1801,
+     "rank": 4790793
+    },
+    {
+     "season": "2022/23",
+     "total": 1882,
+     "rank": 6648293
+    },
+    {
+     "season": "2023/24",
+     "total": 2023,
+     "rank": 4508469
+    },
+    {
+     "season": "2024/25",
+     "total": 2239,
+     "rank": 2291314
+    },
+    {
+     "season": "2025/26",
+     "total": 2183,
+     "rank": 1088283
     }
    ]
   },
@@ -7110,7 +7274,7 @@
      "transfers": 1,
      "hit_cost": 0,
      "bench": 8,
-     "overall_rank": 1762016
+     "overall_rank": 1868566
     }
    ],
    "chips": [
@@ -7293,7 +7457,7 @@
      "transfers": 1,
      "hit_cost": 0,
      "bench": 2,
-     "overall_rank": 1858788
+     "overall_rank": 1968029
     }
    ],
    "chips": [
@@ -7495,7 +7659,7 @@
      "transfers": 1,
      "hit_cost": 0,
      "bench": 3,
-     "overall_rank": 3002509
+     "overall_rank": 3129693
     }
    ],
    "chips": [
@@ -7668,7 +7832,7 @@
      "transfers": 1,
      "hit_cost": 0,
      "bench": 7,
-     "overall_rank": 4223106
+     "overall_rank": 4357272
     }
    ],
    "chips": [
@@ -7876,12 +8040,12 @@
     },
     {
      "gw": 15,
-     "points": 45,
-     "total_points": 793,
+     "points": 47,
+     "total_points": 795,
      "transfers": 3,
      "hit_cost": 0,
-     "bench": 7,
-     "overall_rank": 4774221
+     "bench": 5,
+     "overall_rank": 4822551
     }
    ],
    "chips": [
@@ -8065,7 +8229,7 @@
      "transfers": 1,
      "hit_cost": 0,
      "bench": 7,
-     "overall_rank": 7145621
+     "overall_rank": 7271380
     }
    ],
    "chips": [
