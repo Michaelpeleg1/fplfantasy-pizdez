@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:34:31.185Z",
+ "generated_at": "2026-12-22T05:31:14.079Z",
  "league": {
   "id": 237688,
   "name": "Pizdez 2026/27"
@@ -5282,7 +5282,7 @@
      "transfers": 1,
      "hit_cost": 0,
      "bench": 5,
-     "overall_rank": 58290
+     "overall_rank": 64291
     }
    ],
    "chips": [
@@ -5469,11 +5469,11 @@
     {
      "gw": 16,
      "points": 102,
-     "total_points": 1058,
+     "total_points": 1057,
      "transfers": 0,
      "hit_cost": 0,
      "bench": 5,
-     "overall_rank": 63897
+     "overall_rank": 73756
     }
    ],
    "chips": [
@@ -5665,11 +5665,11 @@
     {
      "gw": 16,
      "points": 106,
-     "total_points": 1024,
+     "total_points": 1026,
      "transfers": 3,
      "hit_cost": 4,
      "bench": 0,
-     "overall_rank": 263701
+     "overall_rank": 267477
     }
    ],
    "chips": [
@@ -5872,11 +5872,11 @@
     {
      "gw": 16,
      "points": 76,
-     "total_points": 1020,
+     "total_points": 1023,
      "transfers": 2,
      "hit_cost": 0,
      "bench": 9,
-     "overall_rank": 297254
+     "overall_rank": 291903
     }
    ],
    "chips": [
@@ -6083,11 +6083,11 @@
     {
      "gw": 16,
      "points": 80,
-     "total_points": 1008,
+     "total_points": 1009,
      "transfers": 1,
      "hit_cost": 0,
      "bench": 13,
-     "overall_rank": 438976
+     "overall_rank": 460501
     }
    ],
    "chips": [
@@ -6304,11 +6304,11 @@
     {
      "gw": 16,
      "points": 85,
-     "total_points": 1002,
+     "total_points": 1005,
      "transfers": 2,
      "hit_cost": 4,
      "bench": 19,
-     "overall_rank": 521450
+     "overall_rank": 516728
     }
    ],
    "chips": [
@@ -6515,11 +6515,11 @@
     {
      "gw": 16,
      "points": 86,
-     "total_points": 971,
+     "total_points": 973,
      "transfers": 2,
      "hit_cost": 0,
      "bench": 29,
-     "overall_rank": 1096360
+     "overall_rank": 1119920
     }
    ],
    "chips": [
@@ -6727,11 +6727,11 @@
     {
      "gw": 16,
      "points": 80,
-     "total_points": 968,
+     "total_points": 971,
      "transfers": 0,
      "hit_cost": 0,
      "bench": 7,
-     "overall_rank": 1167023
+     "overall_rank": 1167650
     }
    ],
    "chips": [
@@ -6938,11 +6938,11 @@
     {
      "gw": 16,
      "points": 80,
-     "total_points": 966,
+     "total_points": 967,
      "transfers": 1,
      "hit_cost": 0,
      "bench": 7,
-     "overall_rank": 1219646
+     "overall_rank": 1270905
     }
    ],
    "chips": [
@@ -7126,11 +7126,11 @@
     {
      "gw": 16,
      "points": 96,
-     "total_points": 960,
+     "total_points": 962,
      "transfers": 1,
      "hit_cost": 0,
      "bench": 10,
-     "overall_rank": 1367889
+     "overall_rank": 1396381
     }
    ],
    "chips": [
@@ -7318,11 +7318,11 @@
     {
      "gw": 16,
      "points": 86,
-     "total_points": 960,
+     "total_points": 959,
      "transfers": 1,
      "hit_cost": 0,
      "bench": 18,
-     "overall_rank": 1362624
+     "overall_rank": 1472581
     }
    ],
    "chips": [
@@ -7524,11 +7524,11 @@
     {
      "gw": 16,
      "points": 77,
-     "total_points": 956,
+     "total_points": 957,
      "transfers": 1,
      "hit_cost": 0,
      "bench": 0,
-     "overall_rank": 1470316
+     "overall_rank": 1528036
     }
    ],
    "chips": [
@@ -7746,11 +7746,11 @@
     {
      "gw": 16,
      "points": 85,
-     "total_points": 945,
+     "total_points": 948,
      "transfers": 1,
      "hit_cost": 0,
      "bench": 2,
-     "overall_rank": 1786015
+     "overall_rank": 1790258
     }
    ],
    "chips": [
@@ -7957,11 +7957,11 @@
     {
      "gw": 16,
      "points": 71,
-     "total_points": 904,
+     "total_points": 905,
      "transfers": 0,
      "hit_cost": 0,
      "bench": 21,
-     "overall_rank": 3196626
+     "overall_rank": 3276506
     }
    ],
    "chips": [
@@ -8139,11 +8139,11 @@
     {
      "gw": 16,
      "points": 77,
-     "total_points": 880,
+     "total_points": 883,
      "transfers": 0,
      "hit_cost": 0,
      "bench": 6,
-     "overall_rank": 4105829
+     "overall_rank": 4110222
     }
    ],
    "chips": [
@@ -8369,7 +8369,7 @@
      "transfers": 0,
      "hit_cost": 0,
      "bench": 6,
-     "overall_rank": 4278436
+     "overall_rank": 4395431
     }
    ],
    "chips": [
@@ -8558,11 +8558,11 @@
     {
      "gw": 16,
      "points": 51,
-     "total_points": 781,
+     "total_points": 783,
      "transfers": 0,
      "hit_cost": 0,
      "bench": 8,
-     "overall_rank": 7422171
+     "overall_rank": 7440132
     }
    ],
    "chips": [
