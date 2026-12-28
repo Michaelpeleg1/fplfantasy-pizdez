@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:31:44.581Z",
+ "generated_at": "2026-12-28T22:35:03.569Z",
  "league": {
   "id": 237688,
   "name": "Pizdez 2026/27"
@@ -121,9 +121,9 @@
   {
    "id": 17,
    "deadline_time": "2026-12-26T11:00:00Z",
-   "finished": false,
+   "finished": true,
    "is_current": true,
-   "data_checked": false
+   "data_checked": true
   },
   {
    "id": 18,
@@ -2847,6 +2847,166 @@
      "multiplier": 0
     }
    ]
+  },
+  {
+   "gw": 17,
+   "entry": 4467392,
+   "name": "daniel sagiants",
+   "team": "chakito",
+   "net": 80,
+   "active_chip": "bboost",
+   "squad": [
+    {
+     "name": "Kinsky",
+     "pos": "GKP",
+     "points": 10,
+     "raw_points": 10,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Calafiori",
+     "pos": "DEF",
+     "points": 0,
+     "raw_points": 0,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "F.Kadıoğlu",
+     "pos": "DEF",
+     "points": 6,
+     "raw_points": 6,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "De Cuyper",
+     "pos": "DEF",
+     "points": 10,
+     "raw_points": 10,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Wirtz",
+     "pos": "MID",
+     "points": 1,
+     "raw_points": 1,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Groß",
+     "pos": "MID",
+     "points": 3,
+     "raw_points": 3,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Rogers",
+     "pos": "MID",
+     "points": 5,
+     "raw_points": 5,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Palmer",
+     "pos": "MID",
+     "points": 6,
+     "raw_points": 6,
+     "captain": false,
+     "vice": true,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Haaland",
+     "pos": "FWD",
+     "points": 24,
+     "raw_points": 12,
+     "captain": true,
+     "vice": false,
+     "bench": false,
+     "multiplier": 2
+    },
+    {
+     "name": "Calvert-Lewin",
+     "pos": "FWD",
+     "points": 2,
+     "raw_points": 2,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "N.Jackson",
+     "pos": "FWD",
+     "points": 9,
+     "raw_points": 9,
+     "captain": false,
+     "vice": false,
+     "bench": false,
+     "multiplier": 1
+    },
+    {
+     "name": "Valdimarsson",
+     "pos": "GKP",
+     "points": 0,
+     "raw_points": 0,
+     "captain": false,
+     "vice": false,
+     "bench": true,
+     "multiplier": 1
+    },
+    {
+     "name": "Tavernier",
+     "pos": "MID",
+     "points": 2,
+     "raw_points": 2,
+     "captain": false,
+     "vice": false,
+     "bench": true,
+     "multiplier": 1
+    },
+    {
+     "name": "Davis",
+     "pos": "DEF",
+     "points": 5,
+     "raw_points": 5,
+     "captain": false,
+     "vice": false,
+     "bench": true,
+     "multiplier": 1
+    },
+    {
+     "name": "Thomas",
+     "pos": "DEF",
+     "points": 1,
+     "raw_points": 1,
+     "captain": false,
+     "vice": false,
+     "bench": true,
+     "multiplier": 1
+    }
+   ]
   }
  ],
  "totw": [
@@ -5296,9 +5456,9 @@
   },
   {
    "gw": 17,
-   "final": false,
-   "formation": "4-3-3",
-   "total": 106,
+   "final": true,
+   "formation": "5-2-3",
+   "total": 108,
    "players": [
     {
      "name": "Kinsky",
@@ -5358,6 +5518,15 @@
      ]
     },
     {
+     "name": "Diop",
+     "club": "IPS",
+     "pos": "DEF",
+     "points": 8,
+     "owners": [
+      "YANIV NISSIM"
+     ]
+    },
+    {
      "name": "Ajer",
      "club": "BRE",
      "pos": "DEF",
@@ -5384,19 +5553,6 @@
      "points": 8,
      "owners": [
       "YANIV NISSIM"
-     ]
-    },
-    {
-     "name": "Palmer",
-     "club": "CHE",
-     "pos": "MID",
-     "points": 6,
-     "owners": [
-      "Tal Arbeli",
-      "Yogev Balilti",
-      "daniel sagiants",
-      "yoan stoyanov",
-      "Michael Peleg"
      ]
     },
     {
@@ -5602,7 +5758,7 @@
      "transfers": 1,
      "hit_cost": 0,
      "bench": 2,
-     "overall_rank": 53486
+     "overall_rank": 54599
     }
    ],
    "chips": [
@@ -5802,7 +5958,7 @@
      "transfers": 2,
      "hit_cost": 0,
      "bench": 10,
-     "overall_rank": 90547
+     "overall_rank": 92531
     }
    ],
    "chips": [
@@ -6007,7 +6163,7 @@
      "transfers": 0,
      "hit_cost": 0,
      "bench": 17,
-     "overall_rank": 272301
+     "overall_rank": 278177
     }
    ],
    "chips": [
@@ -6227,7 +6383,7 @@
      "transfers": 1,
      "hit_cost": 0,
      "bench": 3,
-     "overall_rank": 287490
+     "overall_rank": 293543
     }
    ],
    "chips": [
@@ -6443,7 +6599,7 @@
      "transfers": 2,
      "hit_cost": 4,
      "bench": 21,
-     "overall_rank": 516004
+     "overall_rank": 526804
     }
    ],
    "chips": [
@@ -6663,7 +6819,7 @@
      "transfers": 2,
      "hit_cost": 4,
      "bench": 12,
-     "overall_rank": 590901
+     "overall_rank": 602971
     }
    ],
    "chips": [
@@ -6893,7 +7049,7 @@
      "transfers": 2,
      "hit_cost": 4,
      "bench": 0,
-     "overall_rank": 956189
+     "overall_rank": 975323
     }
    ],
    "chips": [
@@ -7094,7 +7250,7 @@
      "transfers": 1,
      "hit_cost": 0,
      "bench": 6,
-     "overall_rank": 1102808
+     "overall_rank": 1125015
     }
    ],
    "chips": [
@@ -7310,12 +7466,12 @@
     },
     {
      "gw": 17,
-     "points": 65,
-     "total_points": 1039,
+     "points": 67,
+     "total_points": 1041,
      "transfers": 1,
      "hit_cost": 0,
-     "bench": 21,
-     "overall_rank": 1148785
+     "bench": 19,
+     "overall_rank": 1125015
     }
    ],
    "chips": [
@@ -7535,7 +7691,7 @@
      "transfers": 1,
      "hit_cost": 0,
      "bench": 9,
-     "overall_rank": 1343340
+     "overall_rank": 1369921
     }
    ],
    "chips": [
@@ -7736,7 +7892,7 @@
      "transfers": 2,
      "hit_cost": 0,
      "bench": 12,
-     "overall_rank": 1420369
+     "overall_rank": 1448109
     }
    ],
    "chips": [
@@ -7967,7 +8123,7 @@
      "transfers": 2,
      "hit_cost": 0,
      "bench": 9,
-     "overall_rank": 1779515
+     "overall_rank": 1813452
     }
    ],
    "chips": [
@@ -8182,7 +8338,7 @@
      "transfers": 1,
      "hit_cost": 0,
      "bench": 3,
-     "overall_rank": 1803153
+     "overall_rank": 1837553
     }
    ],
    "chips": [
@@ -8402,7 +8558,7 @@
      "transfers": 0,
      "hit_cost": 0,
      "bench": 18,
-     "overall_rank": 3220415
+     "overall_rank": 3276771
     }
    ],
    "chips": [
@@ -8592,12 +8748,12 @@
     },
     {
      "gw": 17,
-     "points": 70,
-     "total_points": 949,
+     "points": 71,
+     "total_points": 950,
      "transfers": 2,
      "hit_cost": 4,
-     "bench": 19,
-     "overall_rank": 4018696
+     "bench": 18,
+     "overall_rank": 4049489
     }
    ],
    "chips": [
@@ -8827,12 +8983,12 @@
     },
     {
      "gw": 17,
-     "points": 45,
-     "total_points": 922,
+     "points": 47,
+     "total_points": 924,
      "transfers": 0,
      "hit_cost": 0,
-     "bench": 5,
-     "overall_rank": 4962676
+     "bench": 3,
+     "overall_rank": 4970272
     }
    ],
    "chips": [
@@ -9029,12 +9185,12 @@
     },
     {
      "gw": 17,
-     "points": 53,
-     "total_points": 841,
+     "points": 61,
+     "total_points": 849,
      "transfers": 0,
      "hit_cost": 0,
-     "bench": 20,
-     "overall_rank": 7434064
+     "bench": 12,
+     "overall_rank": 7318462
     }
    ],
    "chips": [
